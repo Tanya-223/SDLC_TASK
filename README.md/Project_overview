@@ -1,0 +1,64 @@
+SDLC Task Tracker – MERN Stack Project
+About the Project
+
+This project is a simple Project Management Tool built using the MERN stack. The main goal of this application is to show how tasks move through different phases of the Software Development Life Cycle (SDLC) and how their progress can be tracked over time.
+
+It follows a Kanban-style workflow where tasks move from Backlog to In Progress, Testing, and Done. Every phase change is stored so that the full history of a task can be viewed anytime.
+
+Technologies Used  :
+
+Frontend: React.js
+Backend: Node.js and Express.js
+Database: MongoDB Atlas
+API Communication: Axios
+Version Control: Git & GitHub
+
+Features Implemented
+Create and manage users
+Create tasks with title and description
+Assign tasks to specific users
+View tasks grouped by SDLC phases
+Move tasks between phases (Backlog → In Progress → Testing → Done)
+Track and display the complete history of task phase changes
+Basic API key security added for backend routes
+
+How the Application Works:
+Each task starts in the Backlog phase by default. When a task is updated and moved to another phase, the previous phase along with the timestamp is stored in the task history.
+
+The dashboard displays tasks in columns based on their current phase. Users can also expand a task to see its movement history.
+
+
+
+Folder Structure
+sdlc_task
+│
+├── server → Backend code (Node, Express, MongoDB)
+│ ├── models
+│ ├── routes
+│ └── server.js
+│
+└── client → Frontend code (React)
+├── components
+└── App.js
+
+
+
+Design Choices
+I kept the user interface simple and focused more on functionality. The main idea was to clearly demonstrate task flow across SDLC stages and maintain proper tracking of changes.
+Task history is stored inside each task document to make it easy to retrieve and display previous phase updates.
+
+
+
+What I Would Improve
+If I had more time, I would like to add:
+User authentication (login/signup)
+Role-based access (manager, developer)
+Drag and drop movement of tasks
+Notifications when task phases change
+Better UI styling and responsiveness
+Deployment on a cloud platform
+
+
+
+Learning Outcome
+Through this project, I improved my understanding of full-stack development using MERN, API creation, database schema design, and connecting frontend with backend services.
